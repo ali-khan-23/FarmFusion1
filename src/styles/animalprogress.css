@@ -1,0 +1,74 @@
+.animal-progress-container {
+  background: linear-gradient(to bottom right, #ffd89b, #19547b);
+  min-height: 100vh;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  background: #0074e4;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 40px;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.nav-links .active {
+  text-decoration: underline;
+}
+
+.logout {
+  color: #ffeb3b;
+}
+
+.progress-table-wrapper {
+  max-width: 900px;
+  margin: 60px auto;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.search-input {
+  width: 80%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th {
+  background-color: #1d8348;
+  color: white;
+  padding: 10px;
+}
+
+.table-container td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.animal-img {
+  width: 60px;
+  height: 40px;
+  border-radius: 6px;
+  object-fit: cover;
+}
